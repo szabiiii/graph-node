@@ -6,7 +6,7 @@ edition.workspace = true
 [dependencies]
 async-trait = "0.1.50"
 atomic_refcell = "0.1.13"
-bytes = "1.0"
+bytes = "1.11"
 graph = { path = "../graph" }
 # This dependency is temporary. The multiblockchain refactoring is not
 # finished as long as this dependency exists
